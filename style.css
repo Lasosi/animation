@@ -1,0 +1,83 @@
+.wrapper {
+  height: 90vh;
+  background-color: beige;
+  position: relative;
+}
+.test {
+  width: 50px;
+  height: 50px;
+  background-color: fuchsia;
+  color: white;
+  font-size: 1.5em;
+  padding: 5px;
+  position: absolute;
+  animation-name: myAnim2;
+  animation-duration: 5s;
+  animation-timing-function: linear;
+  animation-delay: 0s;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+}
+.wrapper>.hero{
+   left: 0%;
+
+}
+.hero{
+  width: 80px;
+  height: 94px;
+  background-image: url(./hero_spritesheet.png);
+  background-position-y: -94px;
+  animation: move 5s infinite;
+  animation: walk  1s steps(6) infinite;
+  left: 0;
+  transition: left 5s;
+ position: absolute;
+  
+}
+@keyframes walk{
+
+  100%{
+  background-position-x: -480px;
+  
+}
+}
+@keyframes move{
+  from{
+left: 0;
+  }
+  to{
+left: 90%;
+  }
+}
+@keyframes myAnim2 {
+  0% {
+    left: 0;
+    top: 0;
+  }
+  20%{
+    top: 0;
+    left: 50%;
+  }
+  40%{
+    top:50%;
+    left:50%;
+  }
+  60%{
+    top: 50%;
+    left: 0%;
+  }
+  100%{
+    left: 0;
+    right: 0;
+  }
+}
+@keyframes myAnim1 {
+  from {
+    left: 0;
+    top: 0;
+  }
+  to {
+    left: 50%;
+    top: 50%;
+  }
+}
